@@ -1,0 +1,22 @@
+langgraph<2,>=1.0
+ollama<1,>=0.6
+requests[socks]<3,>=2.32
+beautifulsoup4<5,>=4.13
+psutil<8,>=7
+PyAutoGUI<1,>=0.9
+PyGetWindow<1,>=0.0.9
+pywinauto<1,>=0.6.8
+Pillow<14,>=11
+pytesseract<1,>=0.3.13
+selenium<5,>=4.30
+Send2Trash<2,>=1.8
+pypdf<7,>=5
+python-docx<2,>=1.1
+openpyxl<4,>=3.1
+python-pptx<2,>=1.0
+python-dotenv<2,>=1.1
+pytest<10,>=8
+PySide6-Essentials<7,>=6.8
+
+[:platform_system == "Windows"]
+MetaTrader5<6,>=5.0.6231

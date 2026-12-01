@@ -1,0 +1,1 @@
+"""Sentinel desktop interface package."""

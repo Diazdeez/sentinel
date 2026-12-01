@@ -1,0 +1,9 @@
+agents
+computer
+core
+memory
+plugins
+security
+sentinel_cli
+tools
+ui
